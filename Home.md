@@ -1,6 +1,6 @@
 # Introduction
 
-Box CLI Maker 📦 is a Highly Customized Box Maker written in Go. It can form many types of boxes in different style, types, supports colors on Terminal and can detect color and round them off accordingly! You can also make Boxes in Custom Style and it even supports tab lines, Unicode and Emojis insertion.
+Box CLI Maker 📦 is a Highly Customized Box Maker written in Go. It can form many types of boxes in different styles, and types, supports colours on the Terminal and can detect colours and round them off accordingly! You can also make Boxes in Custom Style and even supports tab lines, Unicode and Emojis insertion.
 
 # Installation
 
@@ -8,6 +8,6 @@ Box CLI Maker 📦 is a Highly Customized Box Maker written in Go. It can form m
 
 # Version Info
 
-- Latest Version: `v2.2.2`
-- Last Release: `August 24, 2021`
+- Latest Version: `v2.3.0`
+- Last Release: `October 30, 2022`
 - Supported Go Versions: `>=1.15`
