@@ -1,1 +1,0 @@
-Box CLI Maker 📦 Version v2.2.2 made by Swastik Baranwal
